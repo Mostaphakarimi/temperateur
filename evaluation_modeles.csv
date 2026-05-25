@@ -1,0 +1,4 @@
+Modèle,MAE,RMSE,R²
+Régression Linéaire,1.532,1.897,0.2833
+Polynomiale (deg 2),1.575,1.96,0.2348
+"Ridge (L2, λ=1)",1.532,1.897,0.2833
